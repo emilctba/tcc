@@ -265,96 +265,119 @@
         }
 
         /* Grid de Cards de Impacto */
-        .grid-cards {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 1.8rem;
-            margin-top: 1.8rem;
-        }
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.8rem;
+    margin-top: 1.8rem;
+}
 
-        .card-impacto {
-            background: var(--cor-fundo);
-            padding: 2rem 1.5rem;
-            border-radius: 12px;
-            border: 1px solid var(--cor-borda);
-            border-top: 4px solid var(--cor-primaria);
-            transition: all 0.3s ease;
-        }
+.card-impacto {
+    display: flex;
+    flex-direction: column;
+    background: var(--cor-fundo);
+    padding: 2rem 1.5rem 1.5rem 1.5rem;
+    border-radius: 12px;
+    border: 1px solid var(--cor-borda);
+    border-top: 4px solid var(--cor-primaria);
+    transition: all 0.3s ease;
+}
 
-        .card-impacto:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 20px rgba(0,0,0,0.06);
-            border-top-color: #020617;
-        }
+.card-impacto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.06);
+    border-top-color: #020617;
+}
 
-        .card-impacto i {
-            font-size: 2.2rem;
-            color: var(--cor-primaria);
-            margin-bottom: 1rem;
-            display: block;
-        }
+.card-impacto i {
+    font-size: 2.2rem;
+    color: var(--cor-primaria);
+    margin-bottom: 1rem;
+    display: block;
+}
 
-        .card-impacto h3 {
-            margin: 0 0 0.8rem 0;
-            font-size: 1.15rem;
-            color: var(--cor-primaria);
-        }
+.card-impacto h3 {
+    margin: 0 0 0.8rem 0;
+    font-size: 1.15rem;
+    color: var(--cor-primaria);
+}
 
-        .card-impacto p {
-            font-size: 0.95rem;
-            margin-bottom: 0;
-            color: #475569;
-            text-align: left;
-        }
+.card-impacto p {
+    font-size: 0.95rem;
+    margin-bottom: 1.4rem;
+    color: #475569;
+    text-align: left;
+}
 
-        /* Grid de Gráficos Dinâmicos */
-        .graficos-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 2rem;
-            margin-top: 1.5rem;
-        }
+/* Rodapé da Fonte dentro do Card */
+.card-fonte {
+    margin-top: auto;
+    padding-top: 0.9rem;
+    border-top: 1px solid var(--cor-borda);
+    font-size: 0.8rem;
+    color: #64748b;
+    text-align: left;
+}
 
-        .grafico-card {
-            background: #f8fafc;
-            padding: 1.5rem 1rem;
-            border-radius: 14px;
-            border: 1px solid var(--cor-borda);
-            box-shadow: 0 4px 12px rgba(0,0,0,0.02);
-            width: 100%;
-            overflow: hidden;
-        }
+.card-fonte a {
+    color: var(--cor-primaria);
+    text-decoration: none;
+    font-weight: 600;
+    transition: opacity 0.2s ease;
+}
 
-        .grafico-card h3 {
-            color: var(--cor-primaria);
-            font-size: 1.1rem;
-            margin-bottom: 1rem;
-            text-align: center;
-            padding: 0 0.5rem;
-        }
+.card-fonte a:hover {
+    text-decoration: underline;
+    opacity: 0.8;
+}
 
-        .chart-wrapper {
-            position: relative;
-            width: 100%;
-            max-width: 100%;
-            margin: 0 auto;
-            height: 280px;
-        }
+/* Grid de Gráficos Dinâmicos */
+.graficos-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    margin-top: 1.5rem;
+}
 
-        .grafico-legenda {
-            text-align: left;
-            font-size: 0.88rem;
-            color: #475569;
-            margin-top: 1.2rem;
-            font-style: italic;
-            background: #ffffff;
-            padding: 10px 14px;
-            border-left: 3px solid var(--cor-primaria);
-            border-radius: 6px;
-            box-shadow: 0 2px 6px rgba(0,0,0,0.02);
-            border: 1px solid var(--cor-borda);
-        }
+.grafico-card {
+    background: #f8fafc;
+    padding: 1.5rem 1rem;
+    border-radius: 14px;
+    border: 1px solid var(--cor-borda);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+    width: 100%;
+    overflow: hidden;
+}
 
+.grafico-card h3 {
+    color: var(--cor-primaria);
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    text-align: center;
+    padding: 0 0.5rem;
+}
+
+.chart-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    height: 280px;
+}
+
+.grafico-legenda {
+    text-align: left;
+    font-size: 0.88rem;
+    color: #475569;
+    margin-top: 1.2rem;
+    font-style: italic;
+    background: #ffffff;
+    padding: 10px 14px;
+    border-left: 3px solid var(--cor-primaria);
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+    border: 1px solid var(--cor-borda);
+}
         /* CARROSSEL DE PERGUNTAS */
         .app-container {
             background: #f8fafc;
@@ -735,23 +758,36 @@
 
     <main>
         <!-- INTRODUÇÃO -->
-        <section id="introducao">
-            <h2><i class="fa-solid fa-book-open-reader"></i> Introdução</h2>
-            <p>Nos últimos anos, a expansão e o avanço contínuo das tecnologias digitais transformaram profundamente os padrões de consumo de informação e entretenimento, especialmente entre o público jovem. A ascensão de plataformas baseadas na distribuição de vídeos curtos como TikTok, Instagram Reels e YouTube Shorts popularizou um formato de mídia caracterizado por conteúdos de curta duração, que oferecem um fluxo contínuo e acelerado de estímulos visuais e auditivos.</p>
-            <p>Apesar do entretenimento, a exposição frequente a esses estímulos virtuais desperta crescentes preocupações neurocognitivas. O consumo contínuo ativa intensamente o sistema de recompensa cerebral, promovendo descargas frequentes de dopamina. Consolida-se assim o fenômeno da <strong>fragmentação cognitiva</strong>: a dificuldade em manter a atenção contínua em uma única atividade, acompanhada por redução na memória de trabalho e estado de atenção parcial constante.</p>
-            
-            <div class="destaque-box">
-                "De que maneira o consumo excessivo de vídeos curtos influencia a fragmentação cognitiva dos jovens e como o desenvolvimento de uma plataforma digital interativa pode auxiliar na conscientização e promoção de hábitos tecnológicos mais saudáveis?"
-            </div>
-        </section>
+<!-- INTRODUÇÃO -->
+<section id="introducao">
+    <h2><i class="fa-solid fa-book-open-reader"></i> Introdução</h2>
+    <p>Nos últimos anos, a expansão e o avanço contínuo das tecnologias digitais transformaram profundamente os padrões de consumo de informação e entretenimento, especialmente entre o público jovem. A ascensão de plataformas baseadas na distribuição de vídeos curtos como TikTok, Instagram Reels e YouTube Shorts popularizou um formato de mídia caracterizado por conteúdos de curta duração, que oferecem um fluxo contínuo e acelerado de estímulos visuais e auditivos.</p>
+    <p>Apesar do entretenimento, a exposição frequente a esses estímulos virtuais desperta crescentes preocupações neurocognitivas. O consumo contínuo ativa intensamente o sistema de recompensa cerebral, promovendo descargas frequentes de dopamina. Consolida-se assim o fenômeno da <strong>fragmentação cognitiva</strong>: a dificuldade em manter a atenção contínua em uma única atividade, acompanhada por redução na memória de trabalho e estado de atenção parcial constante.</p>
+    
+    <div class="card-fonte">
+        <span>Fonte: </span>
+        <a href="https://www.scielo.br/j/eb/a/xmNSkzDZ4887VzHKsLQWTkd/?lang=pt" target="_blank" rel="noopener noreferrer">
+            SciELO Brasil — Encontros Bibli (Souza et al., 2026)
+        </a>
+    </div>
 
+    <div class="destaque-box">
+        "De que maneira o consumo excessivo de vídeos curtos influencia a fragmentação cognitiva dos jovens e como o desenvolvimento de uma plataforma digital interativa pode auxiliar na conscientização e promoção de hábitos tecnológicos mais saudáveis?"
+    </div>
+</section>
         <!-- NEUROPLASTICIDADE -->
         <section id="neuroplasticidade">
-            <h2><i class="fa-solid fa-brain"></i> Neuroplasticidade, Dopamina e Recompensa</h2>
-            <p>A dopamina é o neurotransmissor fundamental para a regulação do humor, da motivação e do sistema de recompensa cerebral. As plataformas digitais de vídeos curtos exploram diretamente esse circuito neuroquímico por meio do sistema de <strong>recompensa variável e imediata</strong> a cada rolagem de tela (<em>swipe</em>).</p>
-            <p>Como o cérebro humano possui alta neuroplasticidade — moldando suas conexões neurais com base nos estímulos diários repetidos —, a exposição crônica a conteúdos hiperestimulantes com duração inferior a 30 segundos treina o cérebro para buscar gratificação instantânea. Isso gera tolerância neurobiológica, dificultando enormemente a manutenção do foco em atividades de longo prazo, como a leitura de livros e o estudo acadêmico analítico.</p>
-        </section>
-
+    <h2><i class="fa-solid fa-brain"></i> Neuroplasticidade, Dopamina e Recompensa</h2>
+    <p>A dopamina é o neurotransmissor fundamental para a regulação do humor, da motivação e do sistema de recompensa cerebral. As plataformas digitais de vídeos curtos exploram diretamente esse circuito neuroquímico por meio do sistema de <strong>recompensa variável e imediata</strong> a cada rolagem de tela (<em>swipe</em>).</p>
+    <p>Como o cérebro humano possui alta neuroplasticidade — moldando suas conexões neurais com base nos estímulos diários repetidos —, a exposição crônica a conteúdos hiperestimulantes com duração inferior a 30 segundos treina o cérebro para buscar gratificação instantânea. Isso gera tolerância neurobiológica, dificultando enormemente a manutenção do foco em atividades de longo prazo, como a leitura de livros e o estudo acadêmico analítico.</p>
+    
+    <div class="card-fonte">
+        <span>Fonte: </span>
+        <a href="https://sanarmed.com/dopamina-e-tiktok-ganhe-recompensa-sem-esforco-redacao/" target="_blank" rel="noopener noreferrer">
+            Sanarmed — Educação Médica (2022)
+        </a>
+    </div>
+</section>
         <!-- DADOS E GRÁFICOS -->
         <section id="dados">
             <h2><i class="fa-solid fa-chart-pie"></i> Dados e Gráficos</h2>
@@ -806,28 +842,47 @@
         </section>
 
         <!-- IMPACTOS -->
-        <section id="impactos">
-            <h2><i class="fa-solid fa-bolt"></i> Principais Impactos Cognitivos</h2>
-            
-            <div class="grid-cards">
-                <div class="card-impacto">
-                    <i class="fa-solid fa-book-open-reader"></i>
-                    <h3>Déficit de Atenção Sustentada</h3>
-                    <p>Relatos de dificuldade crescente e irritabilidade ao tentar realizar tarefas que exigem foco contínuo e linear, como leitura de textos acadêmicos para o ENEM ou vestibulares.</p>
-                </div>
-                <div class="card-impacto">
-                    <i class="fa-solid fa-stopwatch"></i>
-                    <h3>Gratificação Imediata</h3>
-                    <p>Condicionamento neural a esperar recompensas instantâneas. Isso gera baixa tolerância à frustração e ansiedade em atividades cujos resultados só aparecem a longo prazo.</p>
-                </div>
-                <div class="card-impacto">
-                    <i class="fa-solid fa-triangle-exclamation"></i>
-                    <h3>Fadiga Mental e Retenção Falha</h3>
-                    <p>A sobrecarga de estímulos e a rápida troca de assunto prejudicam a transferência de informações da memória de trabalho (curto prazo) para a memória de longo prazo.</p>
-                </div>
+<section id="impactos">
+    <h2><i class="fa-solid fa-bolt"></i> Principais Impactos Cognitivos</h2>
+    
+    <div class="grid-cards">
+        <div class="card-impacto">
+            <i class="fa-solid fa-book-open-reader"></i>
+            <h3>Déficit de Atenção Sustentada</h3>
+            <p>Relatos de dificuldade crescente e irritabilidade ao tentar realizar tarefas que exigem foco contínuo e linear, como leitura de textos acadêmicos para o ENEM ou vestibulares.</p>
+            <div class="card-fonte">
+                <span>Fonte: </span>
+                <a href="https://uni-bayreuth.de" target="_blank" rel="noopener noreferrer">
+                    Universidade de Bayreuth (2026)
+                </a>
             </div>
-        </section>
+        </div>
 
+        <div class="card-impacto">
+            <i class="fa-solid fa-stopwatch"></i>
+            <h3>Gratificação Imediata</h3>
+            <p>Condicionamento neural a esperar recompensas instantâneas. Isso gera baixa tolerância à frustração e ansiedade em atividades cujos resultados só aparecem a longo prazo.</p>
+            <div class="card-fonte">
+                <span>Fonte: </span>
+                <a href="https://frontiersin.org" target="_blank" rel="noopener noreferrer">
+                    Frontiers in Psychology (2026)
+                </a>
+            </div>
+        </div>
+
+        <div class="card-impacto">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <h3>Fadiga Mental e Retenção Falha</h3>
+            <p>A sobrecarga de estímulos e a rápida troca de assunto prejudicam a transferência de informações da memória de trabalho (curto prazo) para a memória de longo prazo.</p>
+            <div class="card-fonte">
+                <span>Fonte: </span>
+                <a href="https://nature.com" target="_blank" rel="noopener noreferrer">
+                    Nature / Communications Psychology (2026)
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
         <!-- SOLUÇÕES (PLATAFORMA INTERATIVA COM QUIZ DE 10 PERGUNTAS EM CARROSSEL) -->
         <section id="solucoes">
             <h2><i class="fa-solid fa-laptop-code"></i> Soluções: Plataforma Interativa & Hábitos Saudáveis</h2>
@@ -837,7 +892,7 @@
                 <div id="quiz-wrapper">
                     <!-- Cabeçalho do Quiz (Indicador de Passo) -->
                     <div class="quiz-header">
-                        <span><i class="fa-solid fa-list-check"></i> Questionário de Diagnóstico</span>
+                        <span><i class="fa-solid fa-list-check"></i> Questionário de Fragmentação</span>
                         <span id="quiz-passo-texto">Pergunta 1 de 10</span>
                     </div>
 
@@ -975,7 +1030,7 @@
                 <!-- Painel de Resultados exibido após o teste -->
                 <div id="painel-resultados" class="painel-resultados">
                     <div class="card-diagnostico">
-                        <h4><i class="fa-solid fa-triangle-exclamation"></i> Diagnóstico de Hábitos Cognitivos</h4>
+                        <h4><i class="fa-solid fa-triangle-exclamation"></i>Hábitos Cognitivos:</h4>
                         <p id="resumo-nivel" style="font-weight: bold; margin-bottom: 0.5rem;"></p>
                         <p><strong>Problemas Identificados na sua rotina:</strong></p>
                         <ul id="lista-problemas" class="lista-problemas"></ul>
@@ -1192,7 +1247,7 @@
             if (somaPontos <= 15) {
                 nivel = "Nível de Risco: BAIXO";
                 categoriaRisco = "baixo";
-                orientacao = "Apresentas ótimos hábitos de higiene digital! As tuas tarefas focam-se em manter o controlo e consolidar a tua atenção plena.";
+                orientacao = "Apresenta ótimos hábitos de higiene digital! As tuas tarefas focam-se em manter o controle e consolidar a sua atenção plena.";
             } else if (somaPontos <= 28) {
                 nivel = "Nível de Risco: MODERADO";
                 categoriaRisco = "moderado";
@@ -1200,10 +1255,10 @@
             } else {
                 nivel = "Nível de Risco: ALTO (Fragmentação Cognitiva Severa)";
                 categoriaRisco = "alto";
-                orientacao = "Alerta! Para evitar frustração e abandono, selecionámos micro-hábitos de baixíssimo atrito. Começa devagar para readaptar o teu sistema neural.";
+                orientacao = "Alerta! Para evitar frustração e abandono, selecionámos micro-hábitos de baixíssimo atrito. Começando devagar para readaptar o seu sistema neural.";
             }
 
-            problemas.push("Análise calculada com base nas 10 dimensões de comportamento digital e descanso.");
+            problemas.push("Análise calculada com base nas dimensões comportamentais digitais e de descanso.");
 
             // Seleciona 3 tarefas iniciais aleatórias do banco de 9 do respetivo nível
             const pool = tarefasPorNivel[categoriaRisco];
